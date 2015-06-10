@@ -1,0 +1,1 @@
+If you are experiencing an incompatible project template in VS2013 just install Microsoft Visual Studio 2013 Installers 1.0, Available [here](https://visualstudiogallery.msdn.microsoft.com/9abe329c-9bba-44a1-be59-0fbf6151054d).
